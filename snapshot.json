@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:30:49+08:00",
+  "updated_at": "2026-12-03T12:30:50+08:00",
   "game": "Monster Hunter: World (582010)",
   "players": {
     "alson": {
@@ -315,7 +315,7 @@
           "name": "Conqueror of the New World",
           "desc": "Unlock all achievements for Monster Hunter: World.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/0d4eb4cd87634dc39fd1825441452a3e37365ed3.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c28921e56775afc7d4de5a2fa811736aaa0f43e0.jpg"
         },
@@ -323,7 +323,7 @@
           "name": "The Franchise Hunter",
           "desc": "Complete 50 investigations.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/63acb232633b4f16f54ae60e24b0882db75a43f2.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/de8b396f3ed10fb980521aedefad59013d07932d.jpg"
         },
@@ -331,7 +331,7 @@
           "name": "Step into the Arena",
           "desc": "Complete your first arena quest.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d151d2b1c60e3543d714669ef5d917747d34370e.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5a3538742740121726da5cb3e844ea6600990829.jpg"
         },
@@ -339,7 +339,7 @@
           "name": "Nowhere to Go but Up",
           "desc": "Complete 50 arena quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7e92c584947788145926b039651fb35ec473980f.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9266951e2eaa624189dc42af3b3232afd0ac480b.jpg"
         },
@@ -347,7 +347,7 @@
           "name": "Angling for a Bite",
           "desc": "Catch your first fish.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7466f53e23dc2fd57432a4ec56fe19f80b169f93.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e4569c0007fc38a200758f4f61b75e33b84bf359.jpg"
         },
@@ -355,7 +355,7 @@
           "name": "A Living Fossil",
           "desc": "Capture a fish known as ",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c45170fc2c72c44cb57e6888d94ed79ad87c97e0.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/3e17e45825e7f033698d493b99375ca9057ac8de.jpg"
         },
@@ -363,7 +363,7 @@
           "name": "Snuggles for All",
           "desc": "Capture a fluffy, snuggly creature.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/4fd2543bdbaa9b7bcd20cf7e12a4c23e06cd0299.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d977daf9bbe78126edad1d79ecb680c4275343d8.jpg"
         },
@@ -371,7 +371,7 @@
           "name": "Bristles for All",
           "desc": "Capture a stiff, bristly creature.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/eaed30875f800f8bd151ab7d5adc9b655144b598.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b750d1a4f021bf3b1e9dd93818e96cead006d06a.jpg"
         },
@@ -379,7 +379,7 @@
           "name": "Rainbow Bright",
           "desc": "Capture a creature that glitters like a rainbow.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c2fb677be7db22e6b975b2a175d66319b2bb4bff.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/66c87222591b9eeac39c877b9074219f7c2f7b70.jpg"
         },
@@ -387,7 +387,7 @@
           "name": "Commissioned Work",
           "desc": "Obtain 100,000 research points.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/fe84a73021810b88f879a392b20dfc4909ce0263.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/bda0ee33c3d69de4a0540aa60377d117d8578f35.jpg"
         },
@@ -395,7 +395,7 @@
           "name": "Bourgeois Hunter",
           "desc": "Possess 1,000,000 zenny.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9236b862dc48a8f999278361ebf8271b2b30cd39.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/24ea9003515465a82c00089b71831745cb7389a5.jpg"
         },
@@ -403,7 +403,7 @@
           "name": "Power is Everything",
           "desc": "Obtain five highly rare weapons.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8e66f852333e6c593ff05dfeb35e46ec240da46e.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/1ca581c61c6c8e04a214df8c49735e52a0154e31.jpg"
         },
@@ -411,7 +411,7 @@
           "name": "Monster Ph.D.",
           "desc": "Max out the research level (up to high rank) for many monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a07cf40eeb16b371a1ed208c0c296b076ce62a6c.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/da00d5002d661d37feda60dc1a338212a45f2d5a.jpg"
         },
@@ -419,7 +419,7 @@
           "name": "Indomitable",
           "desc": "Hunt 50 tempered monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/06facb85d2ee884cb2f7bf4dcea65268609f2c2d.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/1da29f2d7a705a2373da2f90b8951b5650dbd248.jpg"
         },
@@ -427,7 +427,7 @@
           "name": "Miniature Crown",
           "desc": "Record your first miniature crown for monsters that appear from low or high rank.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5135d6ea3b06f26c9ac74b1f96c0ad3fae288d81.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e4c73c7e29668074e719b8ba8b51a87071e8352b.jpg"
         },
@@ -435,7 +435,7 @@
           "name": "Miniature Crown Collector",
           "desc": "Obtain a miniature crown for 10 or more monsters that appear from low or high rank.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e91c67f03c559f27c86a6353778da8497babac06.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b2700338529c769f66f28943054a0067f1e512eb.jpg"
         },
@@ -443,7 +443,7 @@
           "name": "Miniature Crown Master",
           "desc": "Obtain a miniature crown for many monsters in your hunting log.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7f58905792fac753e7e044f71a453af1a62b9903.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c7899666994872fc7fb8e14cbb362570576655a.jpg"
         },
@@ -451,7 +451,7 @@
           "name": "Giant Crown Collector",
           "desc": "Obtain a gold crown for 10 or more monsters that appear from low or high rank.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9a5e40075e51c0d74912e1eb512210aa8358c618.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/661f5bf8872138a78167a8aa44084c7d668489f0.jpg"
         },
@@ -459,7 +459,7 @@
           "name": "Giant Crown Master",
           "desc": "Obtain a gold crown for many monsters in your hunting log.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/75634cec0b6d95aca83796506d9f214b54044486.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/35ce1223896d88d7630d2905f52a7078628eed77.jpg"
         },
@@ -467,7 +467,7 @@
           "name": "Capture Pro",
           "desc": "Capture 50 monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a32b6c2469a32889465a6ed4cad6a093042d82ad.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/81cd069f44da75443c23f65af7fdac4d3f84d6bc.jpg"
         },
@@ -475,7 +475,7 @@
           "name": "Elderslayer",
           "desc": "Slay 50 elder dragons.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f172ab7c6ce0a931493f339f74e3f9de08328449.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c6aed8d36ecfbe858e51ed21e73ef72f87dda187.jpg"
         },
@@ -483,7 +483,7 @@
           "name": "Monster Hunter",
           "desc": "Hunt 500 large monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/0a13acb24482f30997864808d5d591014f488fa8.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/57d92b4cd95b5c581a082055c7ec9c43bd693ce2.jpg"
         },
@@ -491,7 +491,7 @@
           "name": "I Am the Reinforcements",
           "desc": "Respond to an SOS flare, and help complete 10 quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ee5d4aba5343fc2e2d107e63136dfb8b2feb0b49.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2f1fcd19d9211583db1fd49d08cf23306b0f0133.jpg"
         },
@@ -499,7 +499,7 @@
           "name": "Spreading the Word",
           "desc": "Collect over 50 Guild Cards.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/636e95f269af734940971375083ca7822d5d06aa.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/108a304cd5b36c3dc1da81e94e4c2be456f57832.jpg"
         },
@@ -507,7 +507,7 @@
           "name": "Established Hunter",
           "desc": "Reach hunter rank 100.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e7d0c5cc00434a33bf3817937bcf2cdc54c48579.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/fa430c2f5c33331a54a049c4a4e55d0cfb939b5e.jpg"
         },
@@ -515,7 +515,7 @@
           "name": "Conqueror of the Hinterlands",
           "desc": "Unlock all achievements for Monster Hunter World: Iceborne.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/4a2a24e5587c16696077aa6bfb0b8f70ca6c5e49.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/bccb3a5a27fe38061f851921993ca9bed884d57f.jpg"
         },
@@ -523,7 +523,7 @@
           "name": "Indomitable Spirit",
           "desc": "Earn the right to take on four-star master rank assignments.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d4f9f67a8bde4c56b67e01249e8f0729962292d9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2cb2a603a0c7df9484010be08e567c0f4abae205.jpg"
         },
@@ -531,7 +531,7 @@
           "name": "The Old Everwyrm",
           "desc": "Earn the right to take on five-star master rank assignments.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/cda13554252055efd3115f0527c8b6a4259699d5.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/625d283bb632e64bc10915a5070d954c8691fe4e.jpg"
         },
@@ -539,7 +539,7 @@
           "name": "An End and a Beginning",
           "desc": "Solve the mystery of the Old Everwyrm.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c5fc305e66b6c100f145690a9f5c5e1827c7d1d0.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b75a17f18556fece132107768740df532ebc607d.jpg"
         },
@@ -547,7 +547,7 @@
           "name": "To the Land of Discoveries",
           "desc": "Reach the Guiding Lands.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/27ee8f8c78681594ff097e872c2947a844a79eb9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ee873f109437b926ad48aad29221002e65aa4c4e.jpg"
         },
@@ -555,7 +555,7 @@
           "name": "Evolving Ecology",
           "desc": "Raise any region to level 7.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ceb1f34f62796558267f5b6a3672306d2cb867f5.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ab97480080991c32a8fb6d6416882dee3fd69ef8.jpg"
         },
@@ -563,7 +563,7 @@
           "name": "In Search of Rare Materials",
           "desc": "Gather materials at rare outcrops and bonepiles.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/143abe19eb6bcb85c3f3d176fec4e037d408fd0b.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/336a6cc632fce98ebcb485392852807397f44eba.jpg"
         },
@@ -571,7 +571,7 @@
           "name": "Insatiable Investigator",
           "desc": "Analyze 50 special tracks.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/41a4c84c7614673650a52ee47961e740f6a2bc14.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c63d470d6f47c466cdabc33194a07c1317657895.jpg"
         },
@@ -579,7 +579,7 @@
           "name": "Fate's Conclusion",
           "desc": "Slay Ruiner Nergigante in the Guiding Lands, removing the cap on maximum master rank.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/44fdf6c1270a6ca9ce779d8b7c020158df8bfa6e.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/760167c6d2baf6960f34b9faba674e63fb1698aa.jpg"
         },
@@ -587,7 +587,7 @@
           "name": "Master Explorer",
           "desc": "Establish all camps in the Hoarfrost Reach.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a114b408b093fa6c933a8e408ef2882de30cf0c0.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/eeb10f3b29de5cebf72e017676d9d8d87ff2559f.jpg"
         },
@@ -595,7 +595,7 @@
           "name": "Golden Gleam",
           "desc": "Capture a creature with a golden gleam in the Hoarfrost Reach.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/99bb753f8f771ec998e51fc4cd50c7c10be285d4.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f92e68b8a04536275caa708ab137b4e8e8dc2550.jpg"
         },
@@ -603,7 +603,7 @@
           "name": "Friendly Pointer",
           "desc": "Capture a creature that seems to be pointing at something.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9dca8427f887532db5ec309c476ab402f8a413ad.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8c9e7112fd77305e7db98fa199b6f09cbc527341.jpg"
         },
@@ -611,7 +611,7 @@
           "name": "Sweet Melody",
           "desc": "Capture a creature that creates a beautiful melody.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/93154711f3a3a4a3c82134dc8ee0818c0dbb2ee6.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ee9f4a1544b29cbc2dadfcb0a0f93cf88bb12fe6.jpg"
         },
@@ -619,7 +619,7 @@
           "name": "Submerged Mystery",
           "desc": "Capture a mysterious creature lurking beneath the water's surface.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c78a563ac6f5869fceafb322c748c512231b5abc.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b49e737d93c69d3047e76f3db873c80f2f8e98ad.jpg"
         },
@@ -627,7 +627,7 @@
           "name": "Celestial Illusion",
           "desc": "Capture a fantastical creature that floats through the sky.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b6d17cfab43d58246770c9d3074887ecd04fc273.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/195b150ff6964baca24eb9bc7da0f652a873ae00.jpg"
         },
@@ -635,7 +635,7 @@
           "name": "Deft Digger",
           "desc": "Capture a creature that loves to dig holes in the ground.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5d38f5234b81c2c45b2fd20beffdcdc4f5ae38ac.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/52bfb922954a6bde23f1c4fe48f24a3ad1d97d93.jpg"
         },
@@ -643,7 +643,7 @@
           "name": "Creatures of the Earth",
           "desc": "Capture a hole-digging creature from every region.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/77f2a093f3a32a8979432dcd8f23be731ca98dfd.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7d340b6f29aa63c1e3ef9305978f0e06e2f5b471.jpg"
         },
@@ -651,7 +651,7 @@
           "name": "Unwavering Defense",
           "desc": "Obtain five extremely rare pieces of armor.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/13d1a98cf42068a4d6ba075370a567c37638eb74.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/06b9befc86ee7aa2b7ebb089c93016c06f89cf15.jpg"
         },
@@ -659,7 +659,7 @@
           "name": "Devastating Offense",
           "desc": "Obtain five extremely rare weapons.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/772d7d304a512a6edc9f4337396f932187928bde.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d06fbb2242fc1dd58ff52ba111b6f66de06ce59e.jpg"
         },
@@ -667,7 +667,7 @@
           "name": "Fledgling Collector",
           "desc": "Find your first treasure.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/045b0e70ddb9419b68c29e8c08eea586e792ef39.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/aff6e77c422467247ff9459853aafd9c33391251.jpg"
         },
@@ -675,7 +675,7 @@
           "name": "Veteran Collector",
           "desc": "Find all treasure within a single locale.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/fd3b855a98579492e9d515cbd9b925943d288744.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/78638bc8ee681f2af93b09be183edbb21ba55b01.jpg"
         },
@@ -683,7 +683,7 @@
           "name": "Ultimate Collector",
           "desc": "Find all treasure.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f65b3116b8b60a857638a0f41c4d92532868e948.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/abc74a946753dd0982b25d93b53eba74c148a179.jpg"
         },
@@ -691,7 +691,7 @@
           "name": "Remodeler",
           "desc": "Change your room's interior for the first time.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ed77ddd68eb5c2f60a0923a2e30b0436afccb5a7.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f5b92d717d540a704f9f87d571ec7d80f6aed654.jpg"
         },
@@ -699,7 +699,7 @@
           "name": "Interior Decorator",
           "desc": "Have 50 different types of room decor to choose from.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b21cb3587b26d19ded1447901961d64df1fcaf0f.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/260267b92e449cae5b63fb00705415082031c797.jpg"
         },
@@ -707,7 +707,7 @@
           "name": "Architectural Artist",
           "desc": "Have 120 different types of room decor to choose from.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c28d9bbc66c7279762a97ebd5cedf025eb87610d.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/39283d5f19fdabad89983a696363797e4e3be99c.jpg"
         },
@@ -715,7 +715,7 @@
           "name": "Fledgling Observer",
           "desc": "Complete your first request for the Lynian Researcher.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b6978ecb76a039d87c18fe811fe9f2bfd7dedada.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/913815f5de64b0a6746c81b4dbfb0920a2ddf874.jpg"
         },
@@ -723,7 +723,7 @@
           "name": "Outstanding Observer",
           "desc": "Complete many requests for the Lynian Researcher.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2e3d857a6f2deaac24199f3d7a3cd4d7ef8b7c37.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7415ae278011bb0c7dcc5e5ddafcf2ec7d1d5a0d.jpg"
         },
@@ -731,7 +731,7 @@
           "name": "Helpful Hunter",
           "desc": "Aid a low rank or high rank hunter on 10 quests as a master rank hunter.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f8ee423f9290efe725dd1c82dbb9226cd3ae71a6.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/253f4b2221c3f984e23ff25f68ad3488d8b2473d.jpg"
         },
@@ -739,7 +739,7 @@
           "name": "Master of Masters",
           "desc": "Reach master rank 200.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ded9f47c57f71b3a90d1f5e5725d7dbddf39ed9b.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/cbe19ef842bc5214011ba535cb05fab529f9e974.jpg"
         },
@@ -747,7 +747,7 @@
           "name": "Monster Master",
           "desc": "Maximize the research level for almost all large monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/6a5af9f222afce7a1d9b47cd45912c110e1ca76c.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/dd422d9c10dc537534ac60c56a309744f0bf2464.jpg"
         },
@@ -755,7 +755,7 @@
           "name": "True Miniature Crown Collector",
           "desc": "Obtain a miniature crown for almost every monster in your hunting log.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9e124302e7447cbee5da41a9a31a120bcc843766.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d7c2e3162f32d48a8712db280afec33ca2ab35f5.jpg"
         },
@@ -763,7 +763,7 @@
           "name": "True Large Crown Collector",
           "desc": "Obtain a gold crown for almost every monster in your hunting log.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/1fadac5e701e8fc8ec5254d6b2a86bea779ce859.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e664ee22806bcfec84eb0c710711750f330edb68.jpg"
         },
@@ -771,7 +771,7 @@
           "name": "Hunter Prodigy",
           "desc": "Hunt 100 large monsters in master rank quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/bdebcf7222685f23cac5a7fe65f09f433c74ca65.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8f61ea5affa24df1ed0915920fe0aab8a5bb2a.jpg"
         },
@@ -779,7 +779,7 @@
           "name": "Master Capturer",
           "desc": "Capture 50 large monsters in master rank quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/4ebdf0236d2ec53ec66e54268c4d1fa0b59c3e6e.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e696d868cf62d8448bd31a815c6882834cd4a53f.jpg"
         },
@@ -787,7 +787,7 @@
           "name": "Master Slayer",
           "desc": "Slay 50 elder dragons in master rank quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a10db6c83b5c23a54d15914c275df5fcbd97dde9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/610f90af6f92a667e3b5486e886bb4e6200ac9ad.jpg"
         },
@@ -795,7 +795,7 @@
           "name": "Confronting the Unknown",
           "desc": "Hunt your first variant monster.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8048dceeb326da92cb0952470ac64e470b3a80.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8f197143da649376182352c5e1b29ce61fcd1b44.jpg"
         },
@@ -803,7 +803,7 @@
           "name": "Seen It All",
           "desc": "Hunt 30 variant monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a3dba2f69834f1332e5b47f1a490450d8bb60d3c.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/eb263d347bebc1838bf41e26d6ece17ba105679a.jpg"
         }
@@ -1122,7 +1122,7 @@
           "name": "Conqueror of the New World",
           "desc": "Unlock all achievements for Monster Hunter: World.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/0d4eb4cd87634dc39fd1825441452a3e37365ed3.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c28921e56775afc7d4de5a2fa811736aaa0f43e0.jpg"
         },
@@ -1130,7 +1130,7 @@
           "name": "The Franchise Hunter",
           "desc": "Complete 50 investigations.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/63acb232633b4f16f54ae60e24b0882db75a43f2.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/de8b396f3ed10fb980521aedefad59013d07932d.jpg"
         },
@@ -1138,7 +1138,7 @@
           "name": "Step into the Arena",
           "desc": "Complete your first arena quest.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d151d2b1c60e3543d714669ef5d917747d34370e.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5a3538742740121726da5cb3e844ea6600990829.jpg"
         },
@@ -1146,7 +1146,7 @@
           "name": "Nowhere to Go but Up",
           "desc": "Complete 50 arena quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7e92c584947788145926b039651fb35ec473980f.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9266951e2eaa624189dc42af3b3232afd0ac480b.jpg"
         },
@@ -1154,7 +1154,7 @@
           "name": "Angling for a Bite",
           "desc": "Catch your first fish.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7466f53e23dc2fd57432a4ec56fe19f80b169f93.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e4569c0007fc38a200758f4f61b75e33b84bf359.jpg"
         },
@@ -1162,7 +1162,7 @@
           "name": "A Living Fossil",
           "desc": "Capture a fish known as ",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c45170fc2c72c44cb57e6888d94ed79ad87c97e0.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/3e17e45825e7f033698d493b99375ca9057ac8de.jpg"
         },
@@ -1170,7 +1170,7 @@
           "name": "Snuggles for All",
           "desc": "Capture a fluffy, snuggly creature.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/4fd2543bdbaa9b7bcd20cf7e12a4c23e06cd0299.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d977daf9bbe78126edad1d79ecb680c4275343d8.jpg"
         },
@@ -1178,7 +1178,7 @@
           "name": "Bristles for All",
           "desc": "Capture a stiff, bristly creature.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/eaed30875f800f8bd151ab7d5adc9b655144b598.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b750d1a4f021bf3b1e9dd93818e96cead006d06a.jpg"
         },
@@ -1186,7 +1186,7 @@
           "name": "Rainbow Bright",
           "desc": "Capture a creature that glitters like a rainbow.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c2fb677be7db22e6b975b2a175d66319b2bb4bff.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/66c87222591b9eeac39c877b9074219f7c2f7b70.jpg"
         },
@@ -1194,7 +1194,7 @@
           "name": "Commissioned Work",
           "desc": "Obtain 100,000 research points.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/fe84a73021810b88f879a392b20dfc4909ce0263.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/bda0ee33c3d69de4a0540aa60377d117d8578f35.jpg"
         },
@@ -1202,7 +1202,7 @@
           "name": "Bourgeois Hunter",
           "desc": "Possess 1,000,000 zenny.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9236b862dc48a8f999278361ebf8271b2b30cd39.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/24ea9003515465a82c00089b71831745cb7389a5.jpg"
         },
@@ -1210,7 +1210,7 @@
           "name": "Power is Everything",
           "desc": "Obtain five highly rare weapons.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8e66f852333e6c593ff05dfeb35e46ec240da46e.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/1ca581c61c6c8e04a214df8c49735e52a0154e31.jpg"
         },
@@ -1218,7 +1218,7 @@
           "name": "Monster Ph.D.",
           "desc": "Max out the research level (up to high rank) for many monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a07cf40eeb16b371a1ed208c0c296b076ce62a6c.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/da00d5002d661d37feda60dc1a338212a45f2d5a.jpg"
         },
@@ -1226,7 +1226,7 @@
           "name": "Indomitable",
           "desc": "Hunt 50 tempered monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/06facb85d2ee884cb2f7bf4dcea65268609f2c2d.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/1da29f2d7a705a2373da2f90b8951b5650dbd248.jpg"
         },
@@ -1234,7 +1234,7 @@
           "name": "Miniature Crown",
           "desc": "Record your first miniature crown for monsters that appear from low or high rank.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5135d6ea3b06f26c9ac74b1f96c0ad3fae288d81.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e4c73c7e29668074e719b8ba8b51a87071e8352b.jpg"
         },
@@ -1242,7 +1242,7 @@
           "name": "Miniature Crown Collector",
           "desc": "Obtain a miniature crown for 10 or more monsters that appear from low or high rank.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e91c67f03c559f27c86a6353778da8497babac06.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b2700338529c769f66f28943054a0067f1e512eb.jpg"
         },
@@ -1250,7 +1250,7 @@
           "name": "Miniature Crown Master",
           "desc": "Obtain a miniature crown for many monsters in your hunting log.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7f58905792fac753e7e044f71a453af1a62b9903.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c7899666994872fc7fb8e14cbb362570576655a.jpg"
         },
@@ -1258,7 +1258,7 @@
           "name": "Giant Crown Collector",
           "desc": "Obtain a gold crown for 10 or more monsters that appear from low or high rank.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9a5e40075e51c0d74912e1eb512210aa8358c618.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/661f5bf8872138a78167a8aa44084c7d668489f0.jpg"
         },
@@ -1266,7 +1266,7 @@
           "name": "Giant Crown Master",
           "desc": "Obtain a gold crown for many monsters in your hunting log.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/75634cec0b6d95aca83796506d9f214b54044486.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/35ce1223896d88d7630d2905f52a7078628eed77.jpg"
         },
@@ -1274,7 +1274,7 @@
           "name": "Capture Pro",
           "desc": "Capture 50 monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a32b6c2469a32889465a6ed4cad6a093042d82ad.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/81cd069f44da75443c23f65af7fdac4d3f84d6bc.jpg"
         },
@@ -1282,7 +1282,7 @@
           "name": "Elderslayer",
           "desc": "Slay 50 elder dragons.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f172ab7c6ce0a931493f339f74e3f9de08328449.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c6aed8d36ecfbe858e51ed21e73ef72f87dda187.jpg"
         },
@@ -1290,7 +1290,7 @@
           "name": "Monster Hunter",
           "desc": "Hunt 500 large monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/0a13acb24482f30997864808d5d591014f488fa8.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/57d92b4cd95b5c581a082055c7ec9c43bd693ce2.jpg"
         },
@@ -1298,7 +1298,7 @@
           "name": "I Am the Reinforcements",
           "desc": "Respond to an SOS flare, and help complete 10 quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ee5d4aba5343fc2e2d107e63136dfb8b2feb0b49.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2f1fcd19d9211583db1fd49d08cf23306b0f0133.jpg"
         },
@@ -1306,7 +1306,7 @@
           "name": "Spreading the Word",
           "desc": "Collect over 50 Guild Cards.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/636e95f269af734940971375083ca7822d5d06aa.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/108a304cd5b36c3dc1da81e94e4c2be456f57832.jpg"
         },
@@ -1314,7 +1314,7 @@
           "name": "Established Hunter",
           "desc": "Reach hunter rank 100.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e7d0c5cc00434a33bf3817937bcf2cdc54c48579.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/fa430c2f5c33331a54a049c4a4e55d0cfb939b5e.jpg"
         },
@@ -1322,7 +1322,7 @@
           "name": "Conqueror of the Hinterlands",
           "desc": "Unlock all achievements for Monster Hunter World: Iceborne.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/4a2a24e5587c16696077aa6bfb0b8f70ca6c5e49.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/bccb3a5a27fe38061f851921993ca9bed884d57f.jpg"
         },
@@ -1330,7 +1330,7 @@
           "name": "Indomitable Spirit",
           "desc": "Earn the right to take on four-star master rank assignments.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d4f9f67a8bde4c56b67e01249e8f0729962292d9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2cb2a603a0c7df9484010be08e567c0f4abae205.jpg"
         },
@@ -1338,7 +1338,7 @@
           "name": "The Old Everwyrm",
           "desc": "Earn the right to take on five-star master rank assignments.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/cda13554252055efd3115f0527c8b6a4259699d5.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/625d283bb632e64bc10915a5070d954c8691fe4e.jpg"
         },
@@ -1346,7 +1346,7 @@
           "name": "An End and a Beginning",
           "desc": "Solve the mystery of the Old Everwyrm.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c5fc305e66b6c100f145690a9f5c5e1827c7d1d0.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b75a17f18556fece132107768740df532ebc607d.jpg"
         },
@@ -1354,7 +1354,7 @@
           "name": "To the Land of Discoveries",
           "desc": "Reach the Guiding Lands.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/27ee8f8c78681594ff097e872c2947a844a79eb9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ee873f109437b926ad48aad29221002e65aa4c4e.jpg"
         },
@@ -1362,7 +1362,7 @@
           "name": "Evolving Ecology",
           "desc": "Raise any region to level 7.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ceb1f34f62796558267f5b6a3672306d2cb867f5.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ab97480080991c32a8fb6d6416882dee3fd69ef8.jpg"
         },
@@ -1370,7 +1370,7 @@
           "name": "In Search of Rare Materials",
           "desc": "Gather materials at rare outcrops and bonepiles.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/143abe19eb6bcb85c3f3d176fec4e037d408fd0b.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/336a6cc632fce98ebcb485392852807397f44eba.jpg"
         },
@@ -1378,7 +1378,7 @@
           "name": "Insatiable Investigator",
           "desc": "Analyze 50 special tracks.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/41a4c84c7614673650a52ee47961e740f6a2bc14.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c63d470d6f47c466cdabc33194a07c1317657895.jpg"
         },
@@ -1386,7 +1386,7 @@
           "name": "Fate's Conclusion",
           "desc": "Slay Ruiner Nergigante in the Guiding Lands, removing the cap on maximum master rank.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/44fdf6c1270a6ca9ce779d8b7c020158df8bfa6e.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/760167c6d2baf6960f34b9faba674e63fb1698aa.jpg"
         },
@@ -1394,7 +1394,7 @@
           "name": "Master Explorer",
           "desc": "Establish all camps in the Hoarfrost Reach.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a114b408b093fa6c933a8e408ef2882de30cf0c0.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/eeb10f3b29de5cebf72e017676d9d8d87ff2559f.jpg"
         },
@@ -1402,7 +1402,7 @@
           "name": "Golden Gleam",
           "desc": "Capture a creature with a golden gleam in the Hoarfrost Reach.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/99bb753f8f771ec998e51fc4cd50c7c10be285d4.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f92e68b8a04536275caa708ab137b4e8e8dc2550.jpg"
         },
@@ -1410,7 +1410,7 @@
           "name": "Friendly Pointer",
           "desc": "Capture a creature that seems to be pointing at something.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9dca8427f887532db5ec309c476ab402f8a413ad.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8c9e7112fd77305e7db98fa199b6f09cbc527341.jpg"
         },
@@ -1418,7 +1418,7 @@
           "name": "Sweet Melody",
           "desc": "Capture a creature that creates a beautiful melody.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/93154711f3a3a4a3c82134dc8ee0818c0dbb2ee6.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ee9f4a1544b29cbc2dadfcb0a0f93cf88bb12fe6.jpg"
         },
@@ -1426,7 +1426,7 @@
           "name": "Submerged Mystery",
           "desc": "Capture a mysterious creature lurking beneath the water's surface.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c78a563ac6f5869fceafb322c748c512231b5abc.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b49e737d93c69d3047e76f3db873c80f2f8e98ad.jpg"
         },
@@ -1434,7 +1434,7 @@
           "name": "Celestial Illusion",
           "desc": "Capture a fantastical creature that floats through the sky.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b6d17cfab43d58246770c9d3074887ecd04fc273.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/195b150ff6964baca24eb9bc7da0f652a873ae00.jpg"
         },
@@ -1442,7 +1442,7 @@
           "name": "Deft Digger",
           "desc": "Capture a creature that loves to dig holes in the ground.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5d38f5234b81c2c45b2fd20beffdcdc4f5ae38ac.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/52bfb922954a6bde23f1c4fe48f24a3ad1d97d93.jpg"
         },
@@ -1450,7 +1450,7 @@
           "name": "Creatures of the Earth",
           "desc": "Capture a hole-digging creature from every region.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/77f2a093f3a32a8979432dcd8f23be731ca98dfd.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7d340b6f29aa63c1e3ef9305978f0e06e2f5b471.jpg"
         },
@@ -1458,7 +1458,7 @@
           "name": "Unwavering Defense",
           "desc": "Obtain five extremely rare pieces of armor.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/13d1a98cf42068a4d6ba075370a567c37638eb74.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/06b9befc86ee7aa2b7ebb089c93016c06f89cf15.jpg"
         },
@@ -1466,7 +1466,7 @@
           "name": "Devastating Offense",
           "desc": "Obtain five extremely rare weapons.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/772d7d304a512a6edc9f4337396f932187928bde.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d06fbb2242fc1dd58ff52ba111b6f66de06ce59e.jpg"
         },
@@ -1474,7 +1474,7 @@
           "name": "Fledgling Collector",
           "desc": "Find your first treasure.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/045b0e70ddb9419b68c29e8c08eea586e792ef39.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/aff6e77c422467247ff9459853aafd9c33391251.jpg"
         },
@@ -1482,7 +1482,7 @@
           "name": "Veteran Collector",
           "desc": "Find all treasure within a single locale.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/fd3b855a98579492e9d515cbd9b925943d288744.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/78638bc8ee681f2af93b09be183edbb21ba55b01.jpg"
         },
@@ -1490,7 +1490,7 @@
           "name": "Ultimate Collector",
           "desc": "Find all treasure.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f65b3116b8b60a857638a0f41c4d92532868e948.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/abc74a946753dd0982b25d93b53eba74c148a179.jpg"
         },
@@ -1498,7 +1498,7 @@
           "name": "Remodeler",
           "desc": "Change your room's interior for the first time.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ed77ddd68eb5c2f60a0923a2e30b0436afccb5a7.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f5b92d717d540a704f9f87d571ec7d80f6aed654.jpg"
         },
@@ -1506,7 +1506,7 @@
           "name": "Interior Decorator",
           "desc": "Have 50 different types of room decor to choose from.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b21cb3587b26d19ded1447901961d64df1fcaf0f.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/260267b92e449cae5b63fb00705415082031c797.jpg"
         },
@@ -1514,7 +1514,7 @@
           "name": "Architectural Artist",
           "desc": "Have 120 different types of room decor to choose from.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c28d9bbc66c7279762a97ebd5cedf025eb87610d.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/39283d5f19fdabad89983a696363797e4e3be99c.jpg"
         },
@@ -1522,7 +1522,7 @@
           "name": "Fledgling Observer",
           "desc": "Complete your first request for the Lynian Researcher.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/b6978ecb76a039d87c18fe811fe9f2bfd7dedada.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/913815f5de64b0a6746c81b4dbfb0920a2ddf874.jpg"
         },
@@ -1530,7 +1530,7 @@
           "name": "Outstanding Observer",
           "desc": "Complete many requests for the Lynian Researcher.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2e3d857a6f2deaac24199f3d7a3cd4d7ef8b7c37.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/7415ae278011bb0c7dcc5e5ddafcf2ec7d1d5a0d.jpg"
         },
@@ -1538,7 +1538,7 @@
           "name": "Helpful Hunter",
           "desc": "Aid a low rank or high rank hunter on 10 quests as a master rank hunter.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f8ee423f9290efe725dd1c82dbb9226cd3ae71a6.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/253f4b2221c3f984e23ff25f68ad3488d8b2473d.jpg"
         },
@@ -1546,7 +1546,7 @@
           "name": "Master of Masters",
           "desc": "Reach master rank 200.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/ded9f47c57f71b3a90d1f5e5725d7dbddf39ed9b.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/cbe19ef842bc5214011ba535cb05fab529f9e974.jpg"
         },
@@ -1554,7 +1554,7 @@
           "name": "Monster Master",
           "desc": "Maximize the research level for almost all large monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/6a5af9f222afce7a1d9b47cd45912c110e1ca76c.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/dd422d9c10dc537534ac60c56a309744f0bf2464.jpg"
         },
@@ -1562,7 +1562,7 @@
           "name": "True Miniature Crown Collector",
           "desc": "Obtain a miniature crown for almost every monster in your hunting log.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/9e124302e7447cbee5da41a9a31a120bcc843766.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d7c2e3162f32d48a8712db280afec33ca2ab35f5.jpg"
         },
@@ -1570,7 +1570,7 @@
           "name": "True Large Crown Collector",
           "desc": "Obtain a gold crown for almost every monster in your hunting log.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/1fadac5e701e8fc8ec5254d6b2a86bea779ce859.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e664ee22806bcfec84eb0c710711750f330edb68.jpg"
         },
@@ -1578,7 +1578,7 @@
           "name": "Hunter Prodigy",
           "desc": "Hunt 100 large monsters in master rank quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/bdebcf7222685f23cac5a7fe65f09f433c74ca65.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8f61ea5affa24df1ed0915920fe0aab8a5bb2a.jpg"
         },
@@ -1586,7 +1586,7 @@
           "name": "Master Capturer",
           "desc": "Capture 50 large monsters in master rank quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/4ebdf0236d2ec53ec66e54268c4d1fa0b59c3e6e.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/e696d868cf62d8448bd31a815c6882834cd4a53f.jpg"
         },
@@ -1594,7 +1594,7 @@
           "name": "Master Slayer",
           "desc": "Slay 50 elder dragons in master rank quests.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a10db6c83b5c23a54d15914c275df5fcbd97dde9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/610f90af6f92a667e3b5486e886bb4e6200ac9ad.jpg"
         },
@@ -1602,7 +1602,7 @@
           "name": "Confronting the Unknown",
           "desc": "Hunt your first variant monster.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8048dceeb326da92cb0952470ac64e470b3a80.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8f197143da649376182352c5e1b29ce61fcd1b44.jpg"
         },
@@ -1610,7 +1610,7 @@
           "name": "Seen It All",
           "desc": "Hunt 30 variant monsters.",
           "unlocked": false,
-          "ts": null,
+          "ts": 0,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a3dba2f69834f1332e5b47f1a490450d8bb60d3c.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/eb263d347bebc1838bf41e26d6ece17ba105679a.jpg"
         }
