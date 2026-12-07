@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:31:41+08:00",
+  "updated_at": "2026-12-07T12:30:59+08:00",
   "game": "Monster Hunter: World (582010)",
   "players": {
     "alson": {
@@ -353,7 +353,7 @@
         },
         {
           "name": "A Living Fossil",
-          "desc": "Capture a fish known as ",
+          "desc": "Capture a fish known as",
           "unlocked": false,
           "ts": null,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c45170fc2c72c44cb57e6888d94ed79ad87c97e0.jpg",
@@ -1160,7 +1160,7 @@
         },
         {
           "name": "A Living Fossil",
-          "desc": "Capture a fish known as ",
+          "desc": "Capture a fish known as",
           "unlocked": false,
           "ts": null,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c45170fc2c72c44cb57e6888d94ed79ad87c97e0.jpg",
