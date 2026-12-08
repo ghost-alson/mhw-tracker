@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07T12:30:59+08:00",
+  "updated_at": "2026-12-08T12:31:34+08:00",
   "game": "Monster Hunter: World (582010)",
   "players": {
     "alson": {
       "steam_id": "76561197968136562",
       "profile": "https://steamcommunity.com/id/alsonn/",
-      "unlocked": 38,
+      "unlocked": 40,
       "achievements": [
         {
           "name": "Welcome to the New World",
@@ -522,8 +522,8 @@
         {
           "name": "Indomitable Spirit",
           "desc": "Earn the right to take on four-star master rank assignments.",
-          "unlocked": false,
-          "ts": null,
+          "unlocked": true,
+          "ts": 1796665426,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d4f9f67a8bde4c56b67e01249e8f0729962292d9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2cb2a603a0c7df9484010be08e567c0f4abae205.jpg"
         },
@@ -794,8 +794,8 @@
         {
           "name": "Confronting the Unknown",
           "desc": "Hunt your first variant monster.",
-          "unlocked": false,
-          "ts": null,
+          "unlocked": true,
+          "ts": 1796665426,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8048dceeb326da92cb0952470ac64e470b3a80.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8f197143da649376182352c5e1b29ce61fcd1b44.jpg"
         },
@@ -812,7 +812,7 @@
     "qunyx": {
       "steam_id": "76561198870576609",
       "profile": "https://steamcommunity.com/id/Quunyx/",
-      "unlocked": 38,
+      "unlocked": 40,
       "achievements": [
         {
           "name": "Welcome to the New World",
@@ -1329,8 +1329,8 @@
         {
           "name": "Indomitable Spirit",
           "desc": "Earn the right to take on four-star master rank assignments.",
-          "unlocked": false,
-          "ts": null,
+          "unlocked": true,
+          "ts": 1796665418,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d4f9f67a8bde4c56b67e01249e8f0729962292d9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2cb2a603a0c7df9484010be08e567c0f4abae205.jpg"
         },
@@ -1601,8 +1601,8 @@
         {
           "name": "Confronting the Unknown",
           "desc": "Hunt your first variant monster.",
-          "unlocked": false,
-          "ts": null,
+          "unlocked": true,
+          "ts": 1796665418,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8048dceeb326da92cb0952470ac64e470b3a80.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8f197143da649376182352c5e1b29ce61fcd1b44.jpg"
         },
