@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:31:16+08:00",
+  "updated_at": "2026-12-10T12:30:51+08:00",
   "game": "Monster Hunter: World (582010)",
   "players": {
     "alson": {
@@ -232,6 +232,14 @@
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/030ca55fd6d25ad11184a30eb150266d9454785c.jpg"
         },
         {
+          "name": "Indomitable Spirit",
+          "desc": "Earn the right to take on four-star master rank assignments.",
+          "unlocked": true,
+          "ts": 1796665426,
+          "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d4f9f67a8bde4c56b67e01249e8f0729962292d9.jpg",
+          "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2cb2a603a0c7df9484010be08e567c0f4abae205.jpg"
+        },
+        {
           "name": "Source of Relaxation",
           "desc": "Spend some time in a natural hot spring.",
           "unlocked": true,
@@ -312,6 +320,14 @@
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f9c980e8730f2cc4c65fc6a869bafe4bda342893.jpg"
         },
         {
+          "name": "Confronting the Unknown",
+          "desc": "Hunt your first variant monster.",
+          "unlocked": true,
+          "ts": 1796665426,
+          "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8048dceeb326da92cb0952470ac64e470b3a80.jpg",
+          "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8f197143da649376182352c5e1b29ce61fcd1b44.jpg"
+        },
+        {
           "name": "Conqueror of the New World",
           "desc": "Unlock all achievements for Monster Hunter: World.",
           "unlocked": false,
@@ -353,7 +369,7 @@
         },
         {
           "name": "A Living Fossil",
-          "desc": "Capture a fish known as",
+          "desc": "Capture a fish known as ",
           "unlocked": false,
           "ts": null,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c45170fc2c72c44cb57e6888d94ed79ad87c97e0.jpg",
@@ -518,14 +534,6 @@
           "ts": null,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/4a2a24e5587c16696077aa6bfb0b8f70ca6c5e49.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/bccb3a5a27fe38061f851921993ca9bed884d57f.jpg"
-        },
-        {
-          "name": "Indomitable Spirit",
-          "desc": "Earn the right to take on four-star master rank assignments.",
-          "unlocked": true,
-          "ts": 1796665426,
-          "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d4f9f67a8bde4c56b67e01249e8f0729962292d9.jpg",
-          "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2cb2a603a0c7df9484010be08e567c0f4abae205.jpg"
         },
         {
           "name": "The Old Everwyrm",
@@ -790,14 +798,6 @@
           "ts": null,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a10db6c83b5c23a54d15914c275df5fcbd97dde9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/610f90af6f92a667e3b5486e886bb4e6200ac9ad.jpg"
-        },
-        {
-          "name": "Confronting the Unknown",
-          "desc": "Hunt your first variant monster.",
-          "unlocked": true,
-          "ts": 1796665426,
-          "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8048dceeb326da92cb0952470ac64e470b3a80.jpg",
-          "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8f197143da649376182352c5e1b29ce61fcd1b44.jpg"
         },
         {
           "name": "Seen It All",
@@ -1039,6 +1039,14 @@
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/030ca55fd6d25ad11184a30eb150266d9454785c.jpg"
         },
         {
+          "name": "Indomitable Spirit",
+          "desc": "Earn the right to take on four-star master rank assignments.",
+          "unlocked": true,
+          "ts": 1796665418,
+          "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d4f9f67a8bde4c56b67e01249e8f0729962292d9.jpg",
+          "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2cb2a603a0c7df9484010be08e567c0f4abae205.jpg"
+        },
+        {
           "name": "Source of Relaxation",
           "desc": "Spend some time in a natural hot spring.",
           "unlocked": true,
@@ -1119,6 +1127,14 @@
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/f9c980e8730f2cc4c65fc6a869bafe4bda342893.jpg"
         },
         {
+          "name": "Confronting the Unknown",
+          "desc": "Hunt your first variant monster.",
+          "unlocked": true,
+          "ts": 1796665418,
+          "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8048dceeb326da92cb0952470ac64e470b3a80.jpg",
+          "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8f197143da649376182352c5e1b29ce61fcd1b44.jpg"
+        },
+        {
           "name": "Conqueror of the New World",
           "desc": "Unlock all achievements for Monster Hunter: World.",
           "unlocked": false,
@@ -1160,7 +1176,7 @@
         },
         {
           "name": "A Living Fossil",
-          "desc": "Capture a fish known as",
+          "desc": "Capture a fish known as ",
           "unlocked": false,
           "ts": null,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/c45170fc2c72c44cb57e6888d94ed79ad87c97e0.jpg",
@@ -1325,14 +1341,6 @@
           "ts": null,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/4a2a24e5587c16696077aa6bfb0b8f70ca6c5e49.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/bccb3a5a27fe38061f851921993ca9bed884d57f.jpg"
-        },
-        {
-          "name": "Indomitable Spirit",
-          "desc": "Earn the right to take on four-star master rank assignments.",
-          "unlocked": true,
-          "ts": 1796665418,
-          "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/d4f9f67a8bde4c56b67e01249e8f0729962292d9.jpg",
-          "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/2cb2a603a0c7df9484010be08e567c0f4abae205.jpg"
         },
         {
           "name": "The Old Everwyrm",
@@ -1597,14 +1605,6 @@
           "ts": null,
           "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/a10db6c83b5c23a54d15914c275df5fcbd97dde9.jpg",
           "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/610f90af6f92a667e3b5486e886bb4e6200ac9ad.jpg"
-        },
-        {
-          "name": "Confronting the Unknown",
-          "desc": "Hunt your first variant monster.",
-          "unlocked": true,
-          "ts": 1796665418,
-          "iconOpen": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/5c8048dceeb326da92cb0952470ac64e470b3a80.jpg",
-          "iconClosed": "https://shared.fastly.steamstatic.com/community_assets/images/apps/582010/8f197143da649376182352c5e1b29ce61fcd1b44.jpg"
         },
         {
           "name": "Seen It All",
